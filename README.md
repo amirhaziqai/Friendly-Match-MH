@@ -40,9 +40,9 @@ The anon key is intended to be public. Never put a Supabase service-role key in 
 
 ## Use it
 
-- If this Supabase project already has the app installed, run `alter table public.events add column if not exists theme text not null default 'light';` in **SQL Editor** once to enable saved event colour schemes.
+- If this Supabase project already has the app installed, run the updated `supabase/schema.sql` in **SQL Editor** to add the saved theme and event date fields. Existing event dates are backfilled from their creation dates.
 - Create a host login in Supabase Auth and sign in through **Host sign in**.
-- Create an event; configure clubs, logo image URLs, categories, pairs and players in **Event setup**.
+- Create an event and set its date; configure clubs, logo image URLs, categories, pairs and players in **Event setup**. Hosts can change the date later in Event setup.
 - Enter court labels (one per line) and choose **Generate balanced schedule**. Round 1 receives those court labels. Later rounds are scheduled with no court set; the host assigns an available court while entering each result. The scheduler avoids scheduling a pair twice in one round and gives precedence to pairs with longer rest and fewer previous games.
 - Use **Export Excel** in Match Schedule to download a formatted `.xlsx` with round, court, category, players, and score columns for printing or manual scoring.
 - Only the host sees **Export Excel** in Match Schedule. Players can download result images and PDFs from **Overall score**. Choose a PNG style: overall wins with logos, overall wins with player rankings, or player rankings only. The result names the winning club. **Save as PDF** opens the print dialog.
