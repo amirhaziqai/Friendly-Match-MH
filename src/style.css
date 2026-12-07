@@ -77,3 +77,27 @@
 }
 @media(max-width:760px){.overall-export{justify-content:flex-start;width:100%}.share-result-card{border-radius:16px}.share-score-line{gap:8px}}
 
+/* Host controls, export choices, and MOBHAZELL-style dark palette */
+.setup-panel select,.export-choice select{height:37px;padding:0 10px;border:1px solid #e1e5dc;border-radius:5px;background:#fff;color:var(--ink);font:12px 'DM Sans'}
+.export-choice{display:flex;align-items:center;gap:7px;color:#747a70;font-size:11px;white-space:nowrap}
+.export-choice select{height:36px;max-width:240px}
+.mvp-category-title{margin:18px 0 4px;color:var(--muted);font:700 12px Manrope}
+.danger-zone{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-top:24px;padding:18px 20px;border:1px solid #e4c9c4;border-radius:10px;background:#fff8f6}
+.danger-zone>div{display:grid;gap:5px}.danger-zone b{font-size:13px;color:#7c352d}.danger-zone span{font-size:11px;color:#8a7773}
+.delete-event-btn{display:inline-flex;align-items:center;gap:7px;padding:9px 12px;border:1px solid #bb675b;border-radius:7px;background:#9e4036;color:#fff;font:600 11px 'DM Sans';cursor:pointer}.delete-event-btn:disabled{opacity:.6;cursor:wait}
+.app.theme-dark{--ink:#f2efe8;--muted:#aaa49a;--line:#3b3935;--green:#c7a65d;--paper:#242322;background:#171615;color:#f2efe8}
+.app.theme-dark .topbar,.app.theme-dark .match-card,.app.theme-dark .mvp-card,.app.theme-dark .setup-panel,.app.theme-dark .overall-card,.app.theme-dark .score-row{background:#242322;border-color:#3b3935;color:#f2efe8}
+.app.theme-dark .topbar{background:#1d1c1a}.app.theme-dark .top-actions select,.app.theme-dark .icon-btn,.app.theme-dark .avatar,.app.theme-dark .host-link{color:#eee9df}
+.app.theme-dark .hero{background-image:radial-gradient(ellipse at 80% 5%,#4c4639 0,transparent 44%),linear-gradient(120deg,#292722,#171615)}
+.app.theme-dark .tabs{border-color:#3b3935}.app.theme-dark .tabs button{color:#b7b0a4}.app.theme-dark .tabs button.active{border-color:#d3b265;color:#e1c579}
+.app.theme-dark .match-side{background:#302f2c;color:#f0ede6}.app.theme-dark .match-side.winning-pair{background:#49402a;color:#ffe5a2;box-shadow:inset 0 0 0 1px #a5884b}
+.app.theme-dark .court-tag,.app.theme-dark .category-tag{background:#33312c;color:#c6bdad}.app.theme-dark .completed{border-color:#61583f}
+.app.theme-dark .overall-head,.app.theme-dark .mvp-head,.app.theme-dark .pair-column{border-color:#3b3935}.app.theme-dark .overall-pair,.app.theme-dark .stats-table th,.app.theme-dark .stats-table td{border-color:#3b3935}.app.theme-dark .stats-table tr.leader{background:#353127}
+.app.theme-dark .overall-wins span,.app.theme-dark .overall-pair small,.app.theme-dark .winner span,.app.theme-dark .footnote,.app.theme-dark .small-note{color:#b1aa9d}
+.app.theme-dark .score-inputs input,.app.theme-dark .court-select-label select,.app.theme-dark .form-grid input,.app.theme-dark .form-grid textarea,.app.theme-dark .category-name input,.app.theme-dark .pair-inputs input,.app.theme-dark .login-modal input,.app.theme-dark .setup-panel select{background:#1a1918;border-color:#494640;color:#f2efe8}
+.app.theme-dark .outline-btn,.app.theme-dark .export-btn{background:#302f2c;border-color:#514d43;color:#e1c579}.app.theme-dark .export-btn:hover{background:#3a372e}
+.app.theme-dark .save-score.saved{background:#aa8b4d!important;border-color:#aa8b4d!important;color:#171615!important}
+.app.theme-dark .empty-state{border-color:#494640;color:#bdb6aa}.app.theme-dark .danger-zone{background:#302321;border-color:#70443d}.app.theme-dark .danger-zone b{color:#e4a198}.app.theme-dark .danger-zone span{color:#c2aaa5}
+.app.theme-dark footer{border-color:#3b3935;color:#aaa49a}.app.theme-dark footer span:first-child{color:#e1c579}
+@media(max-width:760px){.export-actions{width:100%}.export-choice{width:100%;justify-content:space-between}.export-choice select{max-width:none;flex:1}.danger-zone{align-items:flex-start;flex-direction:column}.delete-event-btn{width:100%;justify-content:center}}
+
