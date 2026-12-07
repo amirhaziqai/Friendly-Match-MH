@@ -7,7 +7,7 @@ A reusable pickleball friendly-match app. Events are persistent, shareable, and 
 - **Supabase Free** for Postgres, password-based authentication, and live change notifications. Current free plan includes a 500 MB database and 1 GB file storage; inactive free projects may pause after one week. See [Supabase pricing](https://supabase.com/pricing).
 - **Cloudflare Pages** for free static hosting and HTTPS, including automatic builds from GitHub. Vercel Hobby is also free for personal/non-commercial projects. See [Vercel Hobby plan](https://vercel.com/docs/plans/hobby).
 
-Logos are currently entered as image URLs, so image storage is not required. Each event stores category/pair setup and fixture rows as JSON; that keeps this small matchday app easy to configure. Keep a copy/export of important event results because Supabase Free does not include automatic backups.
+Logos are entered as image URLs. Google Drive file links are converted to thumbnail links; set the file access to “Anyone with the link” so player browsers can display it. Each event stores category/pair setup and fixture rows as JSON; that keeps this small matchday app easy to configure. Keep a copy/export of important event results because Supabase Free does not include automatic backups.
 
 ## Local setup
 
@@ -42,9 +42,9 @@ The anon key is intended to be public. Never put a Supabase service-role key in 
 
 - Create a host login in Supabase Auth and sign in through **Host sign in**.
 - Create an event; configure clubs, logo image URLs, categories, pairs and players in **Event setup**.
-- Set the court count and choose **Generate balanced schedule**. The scheduler places matches into rounds and courts, avoids scheduling a pair twice in one round, and gives precedence to pairs with longer rest and fewer previous games.
+- Enter court labels (one per line) and choose **Generate balanced schedule**. Round 1 receives those court labels. Later rounds are scheduled with no court set; the host assigns an available court while entering each result. The scheduler avoids scheduling a pair twice in one round and gives precedence to pairs with longer rest and fewer previous games.
 - Share the page URL with players. They can view the schedule, live total wins and club MVP leaderboard without signing in.
-- The host uses **Enter scores** to enter both game scores. Save each row to publish the result live. MVP ranks each pair by wins, then by point differential within its own club.
+- The host uses **Enter scores** to select a court and enter both game scores. Save each row to publish the result live; saved checks turn dark. The host can reset one match or all scores. **Overall score** lists players under both club logos, and **Club MVPs** shows every pair with wins, losses, points scored, and points against. MVP ranking uses pair wins, then point differential within that club.
 
 ## Notes
 
@@ -53,4 +53,5 @@ The anon key is intended to be public. Never put a Supabase service-role key in 
 - Free tier quotas and terms can change. Review the linked providers' current terms before deploying for commercial use.
 
 A new event created by the signed-in host starts from the most recently used clubs, logo URLs, categories, pairs, and player names, so you can reuse a fixture template and adjust it for the next matchday. The SQL setup also enables Supabase Realtime for event rows, so saved scores appear on player pages without a refresh.
+
 
