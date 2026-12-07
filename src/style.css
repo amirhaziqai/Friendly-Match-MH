@@ -109,3 +109,9 @@
 .add-court-btn{display:inline-flex;align-items:center;gap:5px;align-self:flex-start;margin-top:7px;padding:6px 9px;border:1px solid #dfe4d9;border-radius:6px;background:#fff;color:#426c4a;font:600 10px 'DM Sans';cursor:pointer}.add-court-btn:hover{background:#f0f5ee}
 .app.theme-dark .add-court-btn{border-color:#49345f;background:#211539;color:#5ee8fa}.app.theme-dark .add-court-btn:hover{background:#302044}
 
+
+/* Keep both club marks fully circular on the Overall Score cards. */
+.overall-card .overall-logo{border-radius:50%!important;background:#09031c;border-color:#3a2461}
+.overall-card .overall-logo img{border-radius:50%;object-fit:cover;background:#09031c}
+.app.theme-dark .overall-card .overall-logo{background:#09031c;border-color:#59327b}
+.app.theme-dark .overall-card .overall-logo img{background:#09031c}
