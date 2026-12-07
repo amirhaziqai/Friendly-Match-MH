@@ -1,6 +1,7 @@
 create table if not exists public.events (
   id uuid primary key default gen_random_uuid(),
   title text not null,
+  event_date date not null default current_date,
   club_a text not null,
   club_b text not null,
   logo_a text,
@@ -12,6 +13,10 @@ create table if not exists public.events (
   created_at timestamptz not null default now()
 );
 alter table public.events add column if not exists court_names text[] not null default array['Court 1', 'Court 2']::text[];
+alter table public.events add column if not exists event_date date;
+update public.events set event_date = created_at::date where event_date is null;
+alter table public.events alter column event_date set default current_date;
+alter table public.events alter column event_date set not null;
 alter table public.events add column if not exists theme text not null default 'light';
 create table if not exists public.event_hosts (
   event_id uuid references public.events(id) on delete cascade,
