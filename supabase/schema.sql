@@ -7,9 +7,11 @@ create table if not exists public.events (
   logo_b text,
   categories jsonb not null default '[]'::jsonb,
   matches jsonb not null default '[]'::jsonb,
+  court_names text[] not null default array['Court 1', 'Court 2']::text[],
   created_by uuid not null references auth.users(id),
   created_at timestamptz not null default now()
 );
+alter table public.events add column if not exists court_names text[] not null default array['Court 1', 'Court 2']::text[];
 create table if not exists public.event_hosts (
   event_id uuid references public.events(id) on delete cascade,
   user_id uuid references auth.users(id) on delete cascade,
@@ -39,4 +41,6 @@ do $$ begin
   alter publication supabase_realtime add table public.events;
 exception when duplicate_object then null;
 end $$;
+
+
 
