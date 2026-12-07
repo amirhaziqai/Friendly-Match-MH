@@ -43,6 +43,8 @@ The anon key is intended to be public. Never put a Supabase service-role key in 
 - Create a host login in Supabase Auth and sign in through **Host sign in**.
 - Create an event; configure clubs, logo image URLs, categories, pairs and players in **Event setup**.
 - Enter court labels (one per line) and choose **Generate balanced schedule**. Round 1 receives those court labels. Later rounds are scheduled with no court set; the host assigns an available court while entering each result. The scheduler avoids scheduling a pair twice in one round and gives precedence to pairs with longer rest and fewer previous games.
+- Use **Export Excel** in Match Schedule to download a formatted `.xlsx` with round, court, category, players, and score columns for printing or manual scoring.
+- In **Overall score**, download the club result card as a PNG for social media, or choose **Save as PDF** and select Save as PDF in the print dialog. The card includes both club logos, total wins, event name, and date.
 - Share the page URL with players. They can view the schedule, live total wins and club MVP leaderboard without signing in.
 - The host uses **Enter scores** to select a court and enter both game scores. Save each row to publish the result live; saved checks turn dark. The host can reset one match or all scores. **Overall score** lists players under both club logos, and **Club MVPs** shows every pair with wins, losses, points scored, and points against. MVP ranking uses pair wins, then point differential within that club.
 
@@ -53,5 +55,7 @@ The anon key is intended to be public. Never put a Supabase service-role key in 
 - Free tier quotas and terms can change. Review the linked providers' current terms before deploying for commercial use.
 
 A new event created by the signed-in host starts from the most recently used clubs, logo URLs, categories, pairs, and player names, so you can reuse a fixture template and adjust it for the next matchday. The SQL setup also enables Supabase Realtime for event rows, so saved scores appear on player pages without a refresh.
+
+
 
 
