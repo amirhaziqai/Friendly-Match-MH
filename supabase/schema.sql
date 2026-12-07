@@ -12,6 +12,7 @@ create table if not exists public.events (
   created_at timestamptz not null default now()
 );
 alter table public.events add column if not exists court_names text[] not null default array['Court 1', 'Court 2']::text[];
+alter table public.events add column if not exists theme text not null default 'light';
 create table if not exists public.event_hosts (
   event_id uuid references public.events(id) on delete cascade,
   user_id uuid references auth.users(id) on delete cascade,
