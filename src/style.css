@@ -106,3 +106,6 @@
 .app.theme-dark .export-choice select,.app.theme-dark .export-choice select option{background:#fff!important;color:#111!important}
 @media(max-width:760px){.export-actions{width:100%}.export-choice{width:100%;justify-content:space-between}.export-choice select{max-width:none;flex:1}.danger-zone{align-items:flex-start;flex-direction:column}.delete-event-btn{width:100%;justify-content:center}}
 
+.add-court-btn{display:inline-flex;align-items:center;gap:5px;align-self:flex-start;margin-top:7px;padding:6px 9px;border:1px solid #dfe4d9;border-radius:6px;background:#fff;color:#426c4a;font:600 10px 'DM Sans';cursor:pointer}.add-court-btn:hover{background:#f0f5ee}
+.app.theme-dark .add-court-btn{border-color:#49345f;background:#211539;color:#5ee8fa}.app.theme-dark .add-court-btn:hover{background:#302044}
+
