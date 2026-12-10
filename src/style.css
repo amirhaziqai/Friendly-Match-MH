@@ -208,3 +208,20 @@
 .app.theme-dark .delete-event-btn{background:#2a122d;border-color:#814078;color:#ff9be8}
 .app.theme-dark .export-choice{color:#c9c0d9}
 .app.theme-dark .empty-state b{color:#f5f1ff}
+
+/* Final contrast pass for the MOBHAZELL landing page */
+.app.theme-dark .topbar{background:#0b0718!important;border-color:#30234b!important}
+.app.theme-dark .landing-hero{background:radial-gradient(ellipse at 12% 0%,#81127e 0,transparent 42%),radial-gradient(ellipse at 92% 92%,#075783 0,transparent 45%),linear-gradient(120deg,#18072a,#08051a 58%,#071829)!important;color:#f5f1ff!important}
+.app.theme-dark .landing-page .landing-event-card{background:linear-gradient(145deg,#1a0d2c,#10091e)!important;border:1px solid #44305c!important;color:#f5f1ff!important}
+.app.theme-dark .landing-page .landing-event-card h4,.app.theme-dark .landing-fixture b{color:#f5f1ff!important}
+.app.theme-dark .landing-page .landing-event-card:hover{border-color:#df19cc!important}
+.app.theme-dark .landing-page .landing-fixture{border-color:#39264f!important}
+.app.theme-dark .landing-page .landing-event-meta time,.app.theme-dark .landing-page .landing-fixture small,.app.theme-dark .landing-page .landing-card-foot{color:#c4bad7!important}
+.app.theme-dark .landing-page .landing-card-foot span:last-child{color:#5ee8fa!important}
+.app.theme-dark .landing-page .event-count{background:#2a1a3a!important;color:#f0e7ff!important}
+.app.theme-dark .landing-page .upcoming-pill{background:#39240e!important;color:#ffd47c!important}
+.app.theme-dark .landing-page .completed-pill{background:#17372c!important;color:#c4f68f!important}
+.app.theme-dark .landing-page .event-group-empty,.app.theme-dark .landing-page .landing-empty{background:#120b20!important;border-color:#49345f!important;color:#d6cde5!important}
+.app.theme-dark .landing-page .landing-empty b{color:#fff!important}
+.app.theme-dark footer .footer-host-link,.app.theme-dark .footer-host-link{background:#211539!important;border:1px solid #68467e!important;color:#72e9ff!important}
+.app.theme-dark footer .footer-host-link:hover{background:#302044!important;color:#fff!important}
