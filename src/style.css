@@ -168,3 +168,43 @@
 .landing-empty b{color:#38463a;font:700 15px Manrope}
 .landing-empty span{font-size:12px}
 @media(max-width:600px){.landing-page{padding:0}.landing-hero{min-height:260px;padding:23px 21px;border-radius:16px}.landing-eyebrow{margin-top:25px}.landing-hero p{font-size:13px}.landing-orbit{right:-140px;top:25px}.orbit-two{right:-85px;top:70px}.landing-events{padding:24px 0}.landing-section-head h2{font-size:20px}.landing-event-card{padding:14px}.landing-fixture{gap:7px}.landing-fixture b{font-size:11px}.landing-fixture>strong{font-size:13px}.landing-fixture>strong i{font-size:9px}}
+
+/* MOBHAZELL dark theme is the only app theme */
+.app.theme-dark{min-height:100vh;background:#09051a;color:#f5f1ff;color-scheme:dark}
+.app.theme-dark .content,.app.theme-dark .landing-page{color:#f5f1ff}
+.app.theme-dark .landing-hero{background:radial-gradient(ellipse at 16% 0%,#751078 0,transparent 40%),radial-gradient(ellipse at 90% 90%,#075a83 0,transparent 44%),linear-gradient(120deg,#170727,#08051a 62%,#081a2c);box-shadow:0 18px 46px #02010b80}
+.app.theme-dark .landing-mark{color:#f0e7ff}.app.theme-dark .landing-mark svg{color:#13d8f4}
+.app.theme-dark .landing-eyebrow{color:#f04cda}
+.app.theme-dark .landing-hero h1 em{color:#d7ff36}
+.app.theme-dark .landing-hero p{color:#d0c9df}
+.app.theme-dark .landing-orbit{border-color:#fa24d51c}.app.theme-dark .orbit-two{border-color:#10d9f42a}
+.app.theme-dark .landing-section-head>span,.app.theme-dark .event-group-title h3{color:#c9c0d9}
+.app.theme-dark .event-count{background:#241638;color:#d5c6e9}
+.app.theme-dark .landing-event-card{background:linear-gradient(145deg,#170d2b,#11091f);border-color:#38244d;color:#f5f1ff;box-shadow:0 6px 20px #02010a66}
+.app.theme-dark .landing-event-card:hover{border-color:#a51b9c;box-shadow:0 12px 28px #070310aa}
+.app.theme-dark .landing-event-meta time,.app.theme-dark .landing-fixture small,.app.theme-dark .landing-card-foot{color:#b9b2ce}
+.app.theme-dark .landing-fixture{border-color:#342345}
+.app.theme-dark .landing-fixture>strong{color:#18dafa}
+.app.theme-dark .landing-fixture>strong i{color:#aaa0bc}
+.app.theme-dark .landing-card-foot span:last-child{color:#5ee8fa}
+.app.theme-dark .upcoming-pill{background:#39240e;color:#ffd074}
+.app.theme-dark .completed-pill{background:#17362c;color:#b5ed8b}
+.app.theme-dark .event-group-empty,.app.theme-dark .landing-empty{border-color:#49345f;color:#c7bfda;background:#120b20}
+.app.theme-dark .landing-empty b{color:#f3edff}
+.app.theme-dark .schedule-filter,.app.theme-dark .court-select-label{color:#c9c0d9}
+.app.theme-dark .schedule-filter select,.app.theme-dark .court-select-label select{background:#0f0920;border-color:#49345f;color:#f5f1ff}
+.app.theme-dark .reset-all,.app.theme-dark .reset-match{background:#211539;border-color:#49345f;color:#ffc0f0}
+.app.theme-dark .footer-host-link{background:#211539;border-color:#49345f;color:#5ee8fa}
+.app.theme-dark .login-modal{background:#160d2a;color:#f5f1ff;box-shadow:0 20px 60px #0009}
+.app.theme-dark .login-modal p{color:#b9b2ce}
+.app.theme-dark .login-modal label{color:#d8d0e5}
+.app.theme-dark .close-modal{color:#d8d0e5}
+.app.theme-dark .modal-icon{background:#28183e;color:#5ee8fa}
+.app.theme-dark .modal-backdrop{background:#05020dc9}
+.app.theme-dark .event-label,.app.theme-dark .section-heading .eyebrow,.app.theme-dark .eyebrow{color:#c9c0d9}
+.app.theme-dark .round-label,.app.theme-dark .legend{color:#b9b2ce}
+.app.theme-dark .court-tag,.app.theme-dark .category-tag{border:1px solid #38244d}
+.app.theme-dark .mvp-category-title{color:#b9b2ce}
+.app.theme-dark .delete-event-btn{background:#2a122d;border-color:#814078;color:#ff9be8}
+.app.theme-dark .export-choice{color:#c9c0d9}
+.app.theme-dark .empty-state b{color:#f5f1ff}
