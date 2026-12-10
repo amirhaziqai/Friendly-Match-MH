@@ -225,3 +225,17 @@
 .app.theme-dark .landing-page .landing-empty b{color:#fff!important}
 .app.theme-dark footer .footer-host-link,.app.theme-dark .footer-host-link{background:#211539!important;border:1px solid #68467e!important;color:#72e9ff!important}
 .app.theme-dark footer .footer-host-link:hover{background:#302044!important;color:#fff!important}
+
+/* Completed event cards use the same club win score as Overall Score */
+.app.theme-dark .landing-result-board{margin:13px 0 0;padding:14px 10px 10px;border-top:1px solid #39264f;text-align:center}
+.app.theme-dark .landing-result-teams{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:10px}
+.app.theme-dark .landing-result-side{display:flex;align-items:center;justify-content:center;gap:9px;min-width:0}
+.app.theme-dark .landing-result-side:last-child{flex-direction:row-reverse}
+.app.theme-dark .landing-result-side>b{font-size:12px;overflow-wrap:anywhere}
+.app.theme-dark .landing-result-logo{position:relative;display:grid;place-items:center;width:38px;height:38px;flex:none;border:1px solid #68467e;border-radius:50%;background:#0b0718;color:#5ee8fa;overflow:hidden}
+.app.theme-dark .landing-result-logo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:50%;z-index:1}
+.app.theme-dark .landing-result-logo i{font:700 10px Manrope;font-style:normal}
+.app.theme-dark .landing-result-score{display:flex;align-items:center;gap:9px;color:#fff;font:800 26px Manrope;white-space:nowrap}
+.app.theme-dark .landing-result-score i{color:#18dafa;font-style:normal;font-size:19px}
+.app.theme-dark .landing-result-outcome{margin-top:10px;color:#d9ff39;font:700 9px var(--mono);letter-spacing:.11em}
+@media(max-width:600px){.app.theme-dark .landing-result-teams{gap:5px}.app.theme-dark .landing-result-side{flex-direction:column!important;gap:5px}.app.theme-dark .landing-result-side>b{font-size:10px;text-align:center}.app.theme-dark .landing-result-score{gap:6px;font-size:22px}}
