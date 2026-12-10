@@ -124,3 +124,47 @@
 .footer-host-link{border:1px solid #d6ddd2;border-radius:8px;padding:8px 11px;background:#fff;color:#2c5a40}
 @media(max-width:900px){.app main{max-width:100%;padding-left:clamp(16px,3vw,28px);padding-right:clamp(16px,3vw,28px)}.match-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.overall-grid{grid-template-columns:1fr}.section-heading{align-items:flex-start;gap:16px;flex-wrap:wrap}.schedule-actions{justify-content:flex-start}}
 @media(max-width:600px){.topbar{height:auto;min-height:60px;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 13px}.top-actions{flex-wrap:wrap;justify-content:flex-end;max-width:70%}.top-actions select{max-width:min(48vw,180px)}.app main{padding:16px 12px 38px}.tabs{gap:14px}.tabs button{padding:12px 1px}.section-heading{display:flex;flex-direction:column;align-items:stretch;gap:12px}.section-heading h2{font-size:20px}.schedule-actions{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;gap:8px}.schedule-filter{grid-column:1/-1;align-items:flex-start;flex-direction:column}.schedule-filter select{width:100%;max-width:none}.schedule-actions .secure{grid-column:1/-1}.schedule-actions .reset-all,.schedule-actions .export-btn{width:100%;white-space:normal}.match-grid{grid-template-columns:minmax(0,1fr)!important}.match-card{min-width:0}.matchup-row{grid-template-columns:minmax(0,1fr) 25px minmax(0,1fr)}.match-side{min-width:0;overflow-wrap:anywhere}.score-row{display:flex;flex-direction:column;align-items:stretch}.score-row-info{width:100%}.score-inputs{width:100%;justify-content:flex-start;flex-wrap:nowrap}.score-inputs input{width:min(18vw,55px)}.overall-export-bottom{display:grid;justify-content:stretch;gap:10px}.export-actions{display:grid;grid-template-columns:1fr}.export-choice{display:grid;gap:5px}.export-choice select{max-width:100%;min-width:0}footer{justify-content:center;text-align:center}.footer-host-link{flex-basis:100%;justify-content:center}}
+
+/* Friendly match landing page */
+.landing-page{max-width:1000px;margin:0 auto;padding:12px 0 24px}
+.landing-hero{position:relative;isolation:isolate;overflow:hidden;min-height:290px;padding:30px clamp(22px,5vw,58px);border-radius:22px;background:radial-gradient(ellipse at 84% 0%,#477557 0,transparent 38%),linear-gradient(120deg,#183c2d,#102a22);color:#fff;box-shadow:0 18px 46px #1a3b2b20}
+.landing-mark{display:flex;align-items:center;gap:9px;font:800 12px Manrope;letter-spacing:.12em;color:#d9ebd5}
+.landing-mark svg{color:#99bd67}
+.landing-eyebrow{position:relative;margin-top:32px;color:#b6d29e;font:500 10px var(--mono);letter-spacing:.17em}
+.landing-hero h1{position:relative;margin:10px 0;font:800 clamp(32px,5vw,52px) Manrope;line-height:1.06;letter-spacing:-.05em}
+.landing-hero h1 em{font-style:normal;color:#b8d681}
+.landing-hero p{position:relative;max-width:480px;margin:12px 0 19px;color:#d1ded2;font-size:14px;line-height:1.65}
+.landing-hero .primary{position:relative;z-index:2}
+.landing-orbit{position:absolute;z-index:-1;border:1px solid #ffffff16;border-radius:50%;width:330px;height:330px;right:7%;top:0}
+.orbit-two{width:230px;height:230px;right:12%;top:50px;border-color:#b7d57a21}
+.landing-events{padding:30px 0}
+.landing-section-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:18px}
+.landing-section-head h2{margin:5px 0 0;font:750 23px Manrope;letter-spacing:-.03em}
+.landing-section-head>span{font-size:12px;color:#7d857d}
+.event-group{margin:22px 0 30px}
+.event-group-title{display:flex;align-items:center;gap:9px;margin-bottom:13px}
+.event-group-title h3{margin:0;font:700 14px Manrope}
+.event-status{width:8px;height:8px;border-radius:50%}
+.upcoming-status{background:#dfa94f}.completed-status{background:#759c70}
+.event-count{display:grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:99px;background:#e9ede4;color:#667565;font-size:11px}
+.landing-event-card{width:100%;margin:0 0 10px;padding:17px 19px;border:1px solid #e3e7df;border-radius:13px;background:#fff;color:var(--ink);text-align:left;cursor:pointer;box-shadow:0 4px 12px #24352508;transition:transform .15s,border-color .15s,box-shadow .15s}
+.landing-event-card:hover{transform:translateY(-2px);border-color:#b6c8b2;box-shadow:0 10px 24px #24352512}
+.landing-event-meta,.landing-card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.landing-event-meta time{font:11px var(--mono);color:#7b837a}
+.event-pill{border-radius:99px;padding:5px 8px;font:9px var(--mono);letter-spacing:.06em}
+.upcoming-pill{background:#fff4dc;color:#86622b}.completed-pill{background:#e8f1e5;color:#52734e}
+.landing-event-card h4{margin:12px 0;font:750 17px Manrope}
+.landing-fixture{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px;padding:13px 0;border-top:1px solid #edf0e9;border-bottom:1px solid #edf0e9}
+.landing-fixture>span{display:grid;gap:4px;min-width:0}
+.landing-fixture>span:last-child{text-align:right}
+.landing-fixture b{font-size:13px;overflow-wrap:anywhere}
+.landing-fixture small{font:9px var(--mono);letter-spacing:.08em;color:#8a9288}
+.landing-fixture>strong{font:700 15px Manrope;white-space:nowrap;color:#315f43}
+.landing-fixture>strong i{font:400 10px 'DM Sans';color:#858c83}
+.landing-card-foot{padding-top:12px;color:#7e877c;font-size:11px}
+.landing-card-foot span:last-child{display:flex;align-items:center;gap:4px;color:#326044;font-weight:700}
+.event-group-empty,.landing-empty{display:flex;align-items:center;gap:10px;padding:20px;border:1px dashed #dce2d9;border-radius:12px;color:#7d857d;font-size:12px}
+.landing-empty{flex-direction:column;justify-content:center;min-height:160px;text-align:center}
+.landing-empty b{color:#38463a;font:700 15px Manrope}
+.landing-empty span{font-size:12px}
+@media(max-width:600px){.landing-page{padding:0}.landing-hero{min-height:260px;padding:23px 21px;border-radius:16px}.landing-eyebrow{margin-top:25px}.landing-hero p{font-size:13px}.landing-orbit{right:-140px;top:25px}.orbit-two{right:-85px;top:70px}.landing-events{padding:24px 0}.landing-section-head h2{font-size:20px}.landing-event-card{padding:14px}.landing-fixture{gap:7px}.landing-fixture b{font-size:11px}.landing-fixture>strong{font-size:13px}.landing-fixture>strong i{font-size:9px}}
